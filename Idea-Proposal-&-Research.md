@@ -1,13 +1,23 @@
 1.	What is/are the problem/s you want to solve? Please provide background based on research. 
 
-For example, if I am building a mobile app to improve maternal health in India, I will need to know how many mothers are dying due to pregnancy and how many children under 2 are dying in India. 
+For the amateur gardener, planting one's own flowers and vegetables is an activity that can be rewarding but also overwhelming. This app aims to be a tool for keeping track of everything in one place.
 
 2.	Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. 
 
-For example, this sport solution is for John. John works on Wall Street and owns an iPhone. He earns more than $200,000 a year + bonus. He goes to 2-3 games a year and invites friends at home to watch the other games. He loves baseball and would love to use a fan app that permits him to stay in touch with his favorite team.
+This tool is targeted towards amateur gardeners and the beginner horticulturist. Let's use "Karen" as an example. Karen is an average, married mother of two. She works a day job, but is also what you would call a homemaker. She is an avid promoter of healthy living and spends her time exercising and buying organic food for herself and her family. And what better way to get organic food than to grow her own. Ever since she began planting however, she's been desiring an app to help keep a personal memo of her vegetables and have a quick and easy way to look up information on each, saving her a lot of trouble.
 
 3.	What are the major features of the solution? List the features.
 
+GardenMate provides users with:
+User account and database storage with Firebase
+Personal garden collection with easy image uploading to an album
+Integration of Plant.net's API, providing deep-learning identification
+Easy information lookup with online resources at the press of a button
+
 4.	How is this solution unique? How does it relate to existing solutions on the market? What are 3 solutions similar or related to what you want to do in the Google Play Store. Do the research and know that you are probably not reinventing the wheel!
 
+"My Vegetable Garden GLEYCO", "Planter - Garden Planner", and "Gardroid" are all similar apps that allow users to look up information on various plants and vegetables. However, all of these apps are reference guides and none of them allow users to create his or her own picture album or have any plant identification features.
+
 5.	What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
+
+This app is developed in Android Studio. It uses the Firebase API for user authentication and database storage. The Plant.net API will also be used for image identification (free up to 50 global user requests/day). Google Material Design is implemented for a more modern UI.
