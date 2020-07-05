@@ -4,7 +4,7 @@ For the amateur gardener, planting one's own flowers and vegetables is an activi
 
 2.	Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. 
 
-This tool is targeted towards amateur gardeners and the beginner horticulturist. Let's use "Karen" as an example. Karen is an average, married mother of two. She works a day job, but is also what you would call a homemaker. She is an avid promoter of healthy living and spends her time exercising and buying organic food for herself and her family. And what better way to get organic food than to grow her own. Ever since she began planting however, she's been desiring an app to help keep a personal memo of her vegetables and have a quick and easy way to look up information on each, saving her a lot of trouble.
+This tool is targeted towards amateur gardeners and the beginner horticulturist. Let's use "Karen" as an example. Karen is an average, married mother of two. She works a day job, but is also what you would call a homemaker. She is an avid promoter of healthy living and spends her time exercising and buying organic food for herself and her family. And what better way to get organic food than to grow her own. Ever since she began planting however, she's been desiring an app to help keep a personal memo of her vegetables and have a quick and easy way to look up information on each plant, saving her a lot of hassle.
 
 3.	What are the major features of the solution? List the features.
 
