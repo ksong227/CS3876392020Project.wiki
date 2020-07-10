@@ -8,6 +8,8 @@ Firebase API<br/>
 https://firebase.google.com/<br/>
 Plant.net API<br/>
 https://my.plantnet.org/usage<br/>
+Picasso API
+https://square.github.io/picasso/
 Manage Users in Firebase<br/>
 https://firebase.google.com/docs/auth/android/manage-users<br/>
 Using CoordinatorLayout in Android apps<br/>
