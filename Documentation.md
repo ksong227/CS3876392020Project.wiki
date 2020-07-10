@@ -1,7 +1,6 @@
 ### References<br/>
 
-Android Asset Studio<br/>
-http://romannurik.github.io/AndroidAssetStudio/<br/>
+**Tools/API**<br/>
 Material Design<br/>
 https://material.io/develop/android<br/>
 Firebase API<br/>
@@ -9,7 +8,10 @@ https://firebase.google.com/<br/>
 Plant.net API<br/>
 https://my.plantnet.org/usage<br/>
 Picasso API
-https://square.github.io/picasso/
+https://square.github.io/picasso/<br/>
+Android Asset Studio<br/>
+http://romannurik.github.io/AndroidAssetStudio/<br/>
+**Tutorials**<br/>
 Manage Users in Firebase<br/>
 https://firebase.google.com/docs/auth/android/manage-users<br/>
 Using CoordinatorLayout in Android apps<br/>
