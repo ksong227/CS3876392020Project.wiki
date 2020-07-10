@@ -7,7 +7,7 @@ Firebase API<br/>
 https://firebase.google.com/<br/>
 Plant.net API<br/>
 https://my.plantnet.org/usage<br/>
-Picasso API
+Picasso API<br/>
 https://square.github.io/picasso/<br/>
 Android Asset Studio<br/>
 http://romannurik.github.io/AndroidAssetStudio/<br/>
