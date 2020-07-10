@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/ksong227/CS3876392020Project/master/pnpdesign.png)
+![](https://raw.githubusercontent.com/ksong227/CS3876392020Project/master/Images/pnpdesign.png)
